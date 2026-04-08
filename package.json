@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-to-claude-migrator",
+  "version": "0.1.0",
+  "description": "MVP scanner for migrating OpenClaw workspaces into Claude Code-compatible bundles",
+  "type": "module",
+  "bin": {
+    "oc2claude": "./src/cli.js"
+  },
+  "scripts": {
+    "scan:fixture": "node ./src/cli.js scan ./test/fixtures/minimal-openclaw --out ./out/fixture-scan",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
